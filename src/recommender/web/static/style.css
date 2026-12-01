@@ -131,7 +131,7 @@ button { font: inherit; cursor: pointer; }
 .search-results li:hover, .search-results li.active { background: #232326; border-left-color: var(--accent); }
 .search-results img, .search-results .thumb {
   width: 32px; height: 48px; border-radius: 2px; object-fit: cover; background: #2a2a2e; flex: none;
-  filter: grayscale(1) contrast(1.15);
+  filter: grayscale(1) contrast(1.15); transition: filter .3s ease;
 }
 
 /* chips + tags: typed case-file labels */
@@ -158,9 +158,12 @@ button { font: inherit; cursor: pointer; }
 }
 .poster img {
   width: 100%; height: 100%; object-fit: cover; display: block;
-  filter: grayscale(1) contrast(1.2) brightness(.92); transition: filter .2s;
+  filter: grayscale(1) contrast(1.2) brightness(.92); transition: filter .4s ease;
 }
-.poster:hover img { filter: grayscale(1) contrast(1.35) brightness(1.05); }
+/* colour bleeds back in on hover (pointer devices only, so a tap on mobile does not leave it stuck) */
+@media (hover: hover) {
+  .poster:hover img, .card:hover .poster img, .search-results li:hover img, .search-results li.active img { filter: none; }
+}
 .poster .fallback {
   position: absolute; inset: 0; display: grid; place-items: center; padding: .7rem; text-align: center;
   font-family: var(--serif); font-style: italic; font-size: .95rem; font-weight: 700; color: var(--text);

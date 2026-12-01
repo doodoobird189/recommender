@@ -29,6 +29,23 @@ with no account and no retraining.
 - **Production-shaped.** `uv` project with a lockfile, `src/` layout, CLI, 40+ tests, ruff, GitHub
   Actions CI, multi-stage Docker image (non-root, healthcheck, gunicorn).
 
+### Design: film noir
+
+The frontend is styled as a 1940s film noir. I picked it on purpose:
+
+- **It suits the subject.** A recommender works like a detective: it pieces together your taste
+  from a few clues and then explains its reasoning. So the explanations ("Because you liked…",
+  shared tags) are set in typewriter type, like notes in a case file, and the headings look like
+  old title cards.
+- **Black-and-white posters keep the page consistent.** Poster art varies wildly in colour, so in
+  full colour the grid looks busy. In monochrome the eye goes to the titles and the reasons
+  instead. Hovering a poster brings its colour back, so you can still recognise a film at a glance.
+- **Crimson is the only accent colour.** That makes what's interactive obvious: the main button,
+  your selected movies, rank badges and the blend the app actually serves in the metrics table.
+- **The atmosphere is CSS only.** Venetian-blind light and film grain are pure CSS (gradients and
+  an inline SVG noise filter), with no image assets. The grain stops animating for visitors who
+  have *reduce motion* turned on, and text colours were chosen for readable contrast on black.
+
 ## Results
 
 Temporal split: trained on every rating before **2020-08-28**, evaluated on what 5,000 users
