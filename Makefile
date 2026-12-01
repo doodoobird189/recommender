@@ -1,7 +1,7 @@
 .DEFAULT_GOAL := help
 DATA_URL := https://files.grouplens.org/datasets/movielens/ml-latest.zip
 
-.PHONY: help install download prepare train evaluate pipeline serve lint format test check docker-build docker-run docker-pipeline deploy clean
+.PHONY: help install download prepare train evaluate pipeline plots serve lint format test check docker-build docker-run docker-pipeline deploy clean
 
 help: ## Show this help
 	@grep -hE '^[a-zA-Z_-]+:.*?## ' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "  \033[36m%-16s\033[0m %s\n", $$1, $$2}'
@@ -24,6 +24,9 @@ evaluate: ## Benchmark all models (random + temporal split) -> reports/
 	uv run recommender evaluate
 
 pipeline: prepare train evaluate ## Run the full offline pipeline
+
+plots: ## Render result charts from reports/metrics.json -> docs/results/
+	python3 scripts/plot_results.py
 
 serve: ## Run the dev server on http://127.0.0.1:5000
 	uv run recommender serve --debug

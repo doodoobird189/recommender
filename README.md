@@ -35,6 +35,11 @@ Temporal split: trained on every rating before **2020-08-28**, evaluated on what
 actually watched *after* that date. This is how a deployed recommender is really used: predicting
 the future from the past.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/results/models-dark.svg">
+  <img alt="Bar chart of NDCG@10 on the temporal split: served hybrid 0.230, popularity last 12 months 0.212, ALS only 0.207, content only 0.160, popularity all-time 0.126" src="docs/results/models-light.svg" width="760">
+</picture>
+
 | Model | NDCG@10 | Recall@10 | Cold-start recall@20 | Catalogue coverage | Novelty |
 |---|---:|---:|---:|---:|---:|
 | Popularity (all-time) | 0.126 | 0.020 | 0.000 | 1.4% | 1.60 |
@@ -53,6 +58,12 @@ Full tables, including a random split and every blend weight: [`reports/metrics.
 2. **The evaluation protocol decides the winner.** On a random split, CF-heavy models win (ALS 0.314,
    cf = 0.9 blend 0.317) and adding more content *hurts* (cf = 0.25: 0.216). Randomly held-out
    ratings reward memorising co-occurrence among popular films. On the temporal split, the hybrid beats ALS by **+11% NDCG and +29% recall**.
+
+   <picture>
+     <source media="(prefers-color-scheme: dark)" srcset="docs/results/blend-dark.svg">
+     <img alt="Line chart of NDCG@10 against CF blend weight: the temporal split peaks at cf = 0.25 (0.230) and falls to 0.207 for ALS only, while the random split rises steadily to 0.314 for ALS only" src="docs/results/blend-light.svg" width="760">
+   </picture>
+
 3. **Naive score blending silently fails.** My first hybrid z-scored both signals, and it never
    recommended a single cold movie (cold recall exactly 0.000). Diagnosis: ALS scores are
    heavy-tailed (top items at z ≈ 12) while genome cosine tops out at z ≈ 3.4, so ALS dominated

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-labelledby="t d" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">The served hybrid beats every baseline on future ratings</title><desc id="d">Hybrid NDCG@10 0.230, 11% above ALS only (0.207). Hybrid (served, cf = 0.25): 0.230; Popularity, last 12 months: 0.212; ALS only: 0.207; Content only (tag genome): 0.160; Popularity, all-time: 0.126</desc>
+<rect width="760" height="380" rx="12" fill="#ffffff"/>
+<text x="24" y="36" font-size="17" font-weight="600" fill="#191919">The served hybrid beats every baseline on future ratings</text>
+<text x="24" y="58" font-size="13" fill="#666666">NDCG@10 on the temporal split (train before 2020-08-28, test after), 5,000 users</text>
+<line x1="230.0" y1="84" x2="230.0" y2="322" stroke="#bdbdbd" stroke-width="1"/>
+<text x="230.0" y="342" font-size="12" fill="#666666" text-anchor="middle">0.00</text>
+<line x1="322.0" y1="84" x2="322.0" y2="322" stroke="#e6e6e6" stroke-width="1"/>
+<text x="322.0" y="342" font-size="12" fill="#666666" text-anchor="middle">0.05</text>
+<line x1="414.0" y1="84" x2="414.0" y2="322" stroke="#e6e6e6" stroke-width="1"/>
+<text x="414.0" y="342" font-size="12" fill="#666666" text-anchor="middle">0.10</text>
+<line x1="506.0" y1="84" x2="506.0" y2="322" stroke="#e6e6e6" stroke-width="1"/>
+<text x="506.0" y="342" font-size="12" fill="#666666" text-anchor="middle">0.15</text>
+<line x1="598.0" y1="84" x2="598.0" y2="322" stroke="#e6e6e6" stroke-width="1"/>
+<text x="598.0" y="342" font-size="12" fill="#666666" text-anchor="middle">0.20</text>
+<line x1="690.0" y1="84" x2="690.0" y2="322" stroke="#e6e6e6" stroke-width="1"/>
+<text x="690.0" y="342" font-size="12" fill="#666666" text-anchor="middle">0.25</text>
+<path d="M230.0,92.0 H648.3 Q652.3,92.0 652.3,96.0 V118.0 Q652.3,122.0 648.3,122.0 H230.0 Z" fill="#257de0"/>
+<text x="218" y="111.5" font-size="13" text-anchor="end" fill="#191919" font-weight="600">Hybrid (served, cf = 0.25)</text>
+<text x="660.3" y="111.5" font-size="13" fill="#191919" font-weight="600">0.230</text>
+<path d="M230.0,140.0 H616.3 Q620.3,140.0 620.3,144.0 V166.0 Q620.3,170.0 616.3,170.0 H230.0 Z" fill="#c3c9d2"/>
+<text x="218" y="159.5" font-size="13" text-anchor="end" fill="#191919" font-weight="400">Popularity, last 12 months</text>
+<text x="628.3" y="159.5" font-size="13" fill="#191919" font-weight="400">0.212</text>
+<path d="M230.0,188.0 H606.3 Q610.3,188.0 610.3,192.0 V214.0 Q610.3,218.0 606.3,218.0 H230.0 Z" fill="#c3c9d2"/>
+<text x="218" y="207.5" font-size="13" text-anchor="end" fill="#191919" font-weight="400">ALS only</text>
+<text x="618.3" y="207.5" font-size="13" fill="#191919" font-weight="400">0.207</text>
+<path d="M230.0,236.0 H521.1 Q525.1,236.0 525.1,240.0 V262.0 Q525.1,266.0 521.1,266.0 H230.0 Z" fill="#c3c9d2"/>
+<text x="218" y="255.5" font-size="13" text-anchor="end" fill="#191919" font-weight="400">Content only (tag genome)</text>
+<text x="533.1" y="255.5" font-size="13" fill="#191919" font-weight="400">0.160</text>
+<path d="M230.0,284.0 H458.4 Q462.4,284.0 462.4,288.0 V310.0 Q462.4,314.0 458.4,314.0 H230.0 Z" fill="#c3c9d2"/>
+<text x="218" y="303.5" font-size="13" text-anchor="end" fill="#191919" font-weight="400">Popularity, all-time</text>
+<text x="470.4" y="303.5" font-size="13" fill="#191919" font-weight="400">0.126</text>
+</svg>
